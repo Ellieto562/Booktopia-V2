@@ -1,6 +1,6 @@
 {
   "Version": 1,
-  "Hash": "CnBxfHN658g6w8uG25Atr2U7Y3LHREH3ore/4nWhs68=",
+  "Hash": "0uiBf6rUq7K91DWfLp4G4oxhy+0PMWgyZXwdtcwvJ7Y=",
   "Source": "Booktopia",
   "BasePath": "_content/Booktopia",
   "Mode": "Default",
@@ -1333,8 +1333,8 @@
       "RelatedAsset": "",
       "AssetTraitName": "",
       "AssetTraitValue": "",
-      "Fingerprint": "xen9zswaw8",
-      "Integrity": "yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8=",
+      "Fingerprint": "1phbayeux5",
+      "Integrity": "q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc=",
       "CopyToOutputDirectory": "Never",
       "CopyToPublishDirectory": "PreserveNewest",
       "OriginalItemSpec": "wwwroot\\css\\site.css"
@@ -2745,6 +2745,51 @@
       ]
     },
     {
+      "Route": "css/site.1phbayeux5.css",
+      "AssetFile": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\wwwroot\\css\\site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6652"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 26 Dec 2026 10:27:56 GMT"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1phbayeux5"
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc="
+        }
+      ]
+    },
+    {
       "Route": "css/site.css",
       "AssetFile": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\wwwroot\\css\\site.css",
       "Selectors": [],
@@ -2755,7 +2800,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "5959"
+          "Value": "6652"
         },
         {
           "Name": "Content-Type",
@@ -2763,11 +2808,11 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8=\""
+          "Value": "\"q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sat, 26 Dec 2026 12:10:11 GMT"
+          "Value": "Sat, 26 Dec 2026 10:27:56 GMT"
         },
         {
           "Name": "Cache-Control",
@@ -2777,52 +2822,7 @@
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.xen9zswaw8.css",
-      "AssetFile": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\wwwroot\\css\\site.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5959"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Sat, 26 Dec 2026 12:10:11 GMT"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "xen9zswaw8"
-        },
-        {
-          "Name": "label",
-          "Value": "css/site.css"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8="
+          "Value": "sha256-q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc="
         }
       ]
     },

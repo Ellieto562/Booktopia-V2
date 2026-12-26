@@ -2305,6 +2305,51 @@
       ]
     },
     {
+      "Route": "css/site.1phbayeux5.css",
+      "AssetFile": "css/site.css",
+      "Selectors": [],
+      "ResponseHeaders": [
+        {
+          "Name": "Accept-Ranges",
+          "Value": "bytes"
+        },
+        {
+          "Name": "Cache-Control",
+          "Value": "max-age=31536000, immutable"
+        },
+        {
+          "Name": "Content-Length",
+          "Value": "6652"
+        },
+        {
+          "Name": "Content-Type",
+          "Value": "text/css"
+        },
+        {
+          "Name": "ETag",
+          "Value": "\"q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc=\""
+        },
+        {
+          "Name": "Last-Modified",
+          "Value": "Sat, 26 Dec 2026 10:27:56 GMT"
+        }
+      ],
+      "EndpointProperties": [
+        {
+          "Name": "fingerprint",
+          "Value": "1phbayeux5"
+        },
+        {
+          "Name": "integrity",
+          "Value": "sha256-q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc="
+        },
+        {
+          "Name": "label",
+          "Value": "css/site.css"
+        }
+      ]
+    },
+    {
       "Route": "css/site.css",
       "AssetFile": "css/site.css",
       "Selectors": [],
@@ -2319,7 +2364,7 @@
         },
         {
           "Name": "Content-Length",
-          "Value": "5959"
+          "Value": "6652"
         },
         {
           "Name": "Content-Type",
@@ -2327,62 +2372,17 @@
         },
         {
           "Name": "ETag",
-          "Value": "\"yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8=\""
+          "Value": "\"q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc=\""
         },
         {
           "Name": "Last-Modified",
-          "Value": "Sat, 26 Dec 2026 12:10:11 GMT"
+          "Value": "Sat, 26 Dec 2026 10:27:56 GMT"
         }
       ],
       "EndpointProperties": [
         {
           "Name": "integrity",
-          "Value": "sha256-yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8="
-        }
-      ]
-    },
-    {
-      "Route": "css/site.xen9zswaw8.css",
-      "AssetFile": "css/site.css",
-      "Selectors": [],
-      "ResponseHeaders": [
-        {
-          "Name": "Accept-Ranges",
-          "Value": "bytes"
-        },
-        {
-          "Name": "Cache-Control",
-          "Value": "max-age=31536000, immutable"
-        },
-        {
-          "Name": "Content-Length",
-          "Value": "5959"
-        },
-        {
-          "Name": "Content-Type",
-          "Value": "text/css"
-        },
-        {
-          "Name": "ETag",
-          "Value": "\"yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8=\""
-        },
-        {
-          "Name": "Last-Modified",
-          "Value": "Sat, 26 Dec 2026 12:10:11 GMT"
-        }
-      ],
-      "EndpointProperties": [
-        {
-          "Name": "fingerprint",
-          "Value": "xen9zswaw8"
-        },
-        {
-          "Name": "integrity",
-          "Value": "sha256-yVHylobaKNES/dLF92u1+J3zlGoVIaNOli+W7J6VWM8="
-        },
-        {
-          "Name": "label",
-          "Value": "css/site.css"
+          "Value": "sha256-q18qnwW5dH+ZUpLsLXwRtkitL83qlL8p0PsDMEuaBuc="
         }
       ]
     },

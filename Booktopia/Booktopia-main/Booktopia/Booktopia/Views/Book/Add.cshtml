@@ -1,35 +1,22 @@
-﻿@* Views/Book/Add.cshtml *@
 @model Booktopia.Models.BookFormModel
+@{
+    ViewData["Title"] = "Add a book";
+}
 
-<h2>Add a New Book</h2>
-
-<form asp-action="Add" method="post">
-    <div class="form-group">
-        <label asp-for="Title">Title</label>
-        <input asp-for="Title" class="form-control" required />
-        <span asp-validation-for="Title" class="text-danger"></span>
+<div class="narrow">
+    <div class="page-heading">
+        <h1>Add a book</h1>
     </div>
 
-    <div class="form-group">
-        <label asp-for="Author">Author</label>
-        <input type="text" asp-for="Author" class="form-control" required />
-        <span asp-validation-for="Author" class="text-danger"></span>
-    </div>
+    <form asp-action="Add" method="post" class="panel">
+        <partial name="_BookFields" model="Model" />
+        <div class="d-flex gap-2">
+            <button type="submit" class="btn btn-primary">Add book</button>
+            <a asp-action="Index" class="btn btn-outline-secondary">Cancel</a>
+        </div>
+    </form>
+</div>
 
-    <div class="form-group">
-        <label asp-for="Genre">Genre</label>
-        <input type="text" asp-for="Genre" class="form-control" required />
-        <span asp-validation-for="Genre" class="text-danger"></span>
-    </div>
-
-    <div class="form-group">
-        <label asp-for="Status">Reading status</label>
-        <select asp-for="Status" class="form-control">
-            <option value="@((int)ReadingStatus.WantToRead)">Want to read</option>
-            <option value="@((int)ReadingStatus.Reading)">Reading</option>
-            <option value="@((int)ReadingStatus.Read)">Read</option>
-        </select>
-    </div>
-
-    <button type="submit" class="btn btn-primary">Add Book</button>
-</form>
+@section Scripts {
+    <partial name="_ValidationScriptsPartial" />
+}

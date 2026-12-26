@@ -1,29 +1,20 @@
-﻿@{
-    ViewData["Title"] = "Home Page";
+@{
+    ViewData["Title"] = "Home";
 }
 
-@if (!User.Identity.IsAuthenticated)
-{
-    <div class="booktopia-home">
-        <h1>Welcome to Booktopia!</h1>
-        <hr class="hr-2 bg-dark" />
-        <h3 class="mt-4"><a href="/Identity/Account/Login" class="action">Login</a> to explore books and create reading lists.</h3>
-        <h3 class="mt-4"><a href="/Identity/Account/Register" class="action">Register</a> if you don't have an account.</h3>
+<section class="hero">
+    <h1>Your books, on one quiet shelf.</h1>
+    <p>Track what you want to read, what you’re reading and what you’ve finished, then group books into your own lists.</p>
+    <div class="hero-actions">
+        @if (User.Identity?.IsAuthenticated == true)
+        {
+            <a asp-controller="Book" asp-action="Index" class="btn btn-primary btn-lg">Open my books</a>
+            <a asp-controller="ReadingList" asp-action="Index" class="btn btn-outline-secondary btn-lg">Reading lists</a>
+        }
+        else
+        {
+            <a asp-area="Identity" asp-page="/Account/Register" class="btn btn-primary btn-lg">Create an account</a>
+            <a asp-area="Identity" asp-page="/Account/Login" class="btn btn-outline-secondary btn-lg">Log in</a>
+        }
     </div>
-}
-else
-{
-    <div>
-        <h1 class="text-center">Welcome to Booktopia!</h1>
-        <p>Booktopia is your personal reading companion. Organize, explore, and track your favorite books effortlessly. Here's what you can do:</p>
-        <ul>
-            <li>Manage Books: Keep your personal book collection organized by title, author, genre, and reading status.</li>
-            <li>Create Reading Lists: Organize books into your custom reading lists.</li>
-            <li>Edit and Manage: Update your reading preferences and modify lists as you go.</li>
-            <li>Track Progress: Mark books as Want to read, Reading, or Read to manage your wishlist and reading history.</li>
-        </ul>
-    </div>
-}
-
-
-
+</section>

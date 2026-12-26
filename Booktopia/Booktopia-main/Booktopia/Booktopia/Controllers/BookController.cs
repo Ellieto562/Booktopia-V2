@@ -1,4 +1,6 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using System.Security.Claims;
+using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Mvc;
 using Booktopia.Data;
 using Booktopia.Models;
 using System.Linq;
@@ -6,6 +8,7 @@ using Booktopia.Models.Entities;
 
 namespace Booktopia.Controllers
 {
+    [Authorize]
     public class BookController : Controller
     {
         private readonly ApplicationDbContext _context;
@@ -15,15 +18,26 @@ namespace Booktopia.Controllers
             _context = context;
         }
 
-        public IActionResult Index(string searchQuery)
+        public IActionResult Index(string? searchQuery, ReadingStatus? status)
         {
-            var books = _context.Books.AsQueryable();
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId is null)
+            {
+                return Unauthorized();
+            }
+
+            var books = _context.Books.Where(book => book.UserId == userId);
 
             if (!string.IsNullOrEmpty(searchQuery))
             {
                 books = books.Where(b => b.Title.Contains(searchQuery) ||
                                          b.Author.Contains(searchQuery) ||
                                          b.Genre.Contains(searchQuery));
+            }
+
+            if (status.HasValue)
+            {
+                books = books.Where(book => book.Status == status.Value);
             }
 
             return View(books.ToList());
@@ -36,24 +50,27 @@ namespace Booktopia.Controllers
         }
 
         [HttpPost]
-        public IActionResult Add(Book book)
+        public IActionResult Add(BookFormModel book)
         {
-            Console.WriteLine($"Title: {book.Title}, Author: {book.Author}, Genre: {book.Genre}");
-
             if (!ModelState.IsValid)
             {
-                Console.WriteLine("Model state is invalid.");
-                foreach (var error in ModelState)
-                {
-                    foreach (var subError in error.Value.Errors)
-                    {
-                        Console.WriteLine($"Field: {error.Key}, Error: {subError.ErrorMessage}");
-                    }
-                }
                 return View(book);
             }
 
-            _context.Books.Add(book);
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId is null)
+            {
+                return Unauthorized();
+            }
+
+            _context.Books.Add(new Book
+            {
+                Title = book.Title,
+                Author = book.Author,
+                Genre = book.Genre,
+                Status = book.Status,
+                UserId = userId
+            });
             _context.SaveChanges();
             return RedirectToAction("Index");
         }
@@ -63,28 +80,50 @@ namespace Booktopia.Controllers
 
         public IActionResult Update(int id)
         {
-            var book = _context.Books.Find(id);
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId is null)
+            {
+                return Unauthorized();
+            }
+
+            var book = _context.Books.FirstOrDefault(book => book.Id == id && book.UserId == userId);
             if (book == null)
             {
                 return NotFound();
             }
-            return View(book);
+            return View(new BookFormModel
+            {
+                Id = book.Id,
+                Title = book.Title,
+                Author = book.Author,
+                Genre = book.Genre,
+                Status = book.Status
+            });
         }
 
         [HttpPost]
-        public IActionResult Update(Book book)
+        public IActionResult Update(BookFormModel book)
         {
             if (ModelState.IsValid)
             {
-                var existingBook = _context.Books.Find(book.Id);
+                var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+                if (userId is null)
+                {
+                    return Unauthorized();
+                }
+
+                var existingBook = _context.Books.FirstOrDefault(existingBook =>
+                    existingBook.Id == book.Id && existingBook.UserId == userId);
                 if (existingBook != null)
                 {
                     existingBook.Title = book.Title;
                     existingBook.Author = book.Author;
                     existingBook.Genre = book.Genre;
+                    existingBook.Status = book.Status;
                     _context.SaveChanges();
                 }
-                return RedirectToAction("Index");
+
+                return existingBook is null ? NotFound() : RedirectToAction("Index");
             }
             return View(book);
         }
@@ -94,7 +133,13 @@ namespace Booktopia.Controllers
         [HttpPost]
         public IActionResult Delete(int id)
         {
-            var book = _context.Books.Find(id);
+            var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
+            if (userId is null)
+            {
+                return Unauthorized();
+            }
+
+            var book = _context.Books.FirstOrDefault(book => book.Id == id && book.UserId == userId);
             if (book == null)
             {
                 return NotFound();

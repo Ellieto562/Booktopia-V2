@@ -31,7 +31,9 @@ namespace Booktopia.Controllers
                                        .ThenInclude(brl => brl.Book)
                                        .ToList();
 
-            ViewBag.Books = _context.Books.ToList();
+            ViewBag.Books = _context.Books
+                                    .Where(book => book.UserId == userId)
+                                    .ToList();
 
             return View(readingLists);
         }
@@ -75,7 +77,8 @@ namespace Booktopia.Controllers
                 return NotFound("Reading list not found.");
             }
 
-            var book = _context.Books.Find(bookId);
+            var book = _context.Books.FirstOrDefault(book =>
+                book.Id == bookId && book.UserId == userId);
             if (book == null)
             {
                 return NotFound("Book not found.");
@@ -101,7 +104,10 @@ namespace Booktopia.Controllers
         public IActionResult RemoveBook(int listId, int bookId)
         {
             var userId = User.FindFirstValue(ClaimTypes.NameIdentifier);
-            var bookReadingList = _context.BookReadingLists.FirstOrDefault(brl => brl.ReadingListId == listId && brl.BookId == bookId);
+            var bookReadingList = _context.BookReadingLists.FirstOrDefault(brl =>
+                brl.ReadingListId == listId &&
+                brl.BookId == bookId &&
+                brl.ReadingList.UserId == userId);
 
             if (bookReadingList == null)
             {

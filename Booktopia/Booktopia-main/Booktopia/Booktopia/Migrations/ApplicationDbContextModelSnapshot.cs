@@ -17,21 +17,6 @@ namespace Booktopia.Migrations
 #pragma warning disable 612, 618
             modelBuilder.HasAnnotation("ProductVersion", "8.0.34");
 
-            modelBuilder.Entity("Booktopia.Models.Entities.Author", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("INTEGER");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Authors");
-                });
-
             modelBuilder.Entity("Booktopia.Models.Entities.Book", b =>
                 {
                     b.Property<int>("Id")
@@ -42,14 +27,11 @@ namespace Booktopia.Migrations
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<int?>("AuthorId")
-                        .HasColumnType("INTEGER");
-
                     b.Property<string>("Genre")
                         .IsRequired()
                         .HasColumnType("TEXT");
 
-                    b.Property<int?>("GenreId")
+                    b.Property<int>("Status")
                         .HasColumnType("INTEGER");
 
                     b.Property<string>("Title")
@@ -61,10 +43,6 @@ namespace Booktopia.Migrations
                         .HasColumnType("TEXT");
 
                     b.HasKey("Id");
-
-                    b.HasIndex("AuthorId");
-
-                    b.HasIndex("GenreId");
 
                     b.HasIndex("UserId");
 
@@ -84,21 +62,6 @@ namespace Booktopia.Migrations
                     b.HasIndex("ReadingListId");
 
                     b.ToTable("BookReadingLists");
-                });
-
-            modelBuilder.Entity("Booktopia.Models.Entities.Genre", b =>
-                {
-                    b.Property<int>("Id")
-                        .ValueGeneratedOnAdd()
-                        .HasColumnType("INTEGER");
-
-                    b.Property<string>("Name")
-                        .IsRequired()
-                        .HasColumnType("TEXT");
-
-                    b.HasKey("Id");
-
-                    b.ToTable("Genres");
                 });
 
             modelBuilder.Entity("Booktopia.Models.Entities.ReadingList", b =>
@@ -320,14 +283,6 @@ namespace Booktopia.Migrations
 
             modelBuilder.Entity("Booktopia.Models.Entities.Book", b =>
                 {
-                    b.HasOne("Booktopia.Models.Entities.Author", null)
-                        .WithMany("Books")
-                        .HasForeignKey("AuthorId");
-
-                    b.HasOne("Booktopia.Models.Entities.Genre", null)
-                        .WithMany("Books")
-                        .HasForeignKey("GenreId");
-
                     b.HasOne("Booktopia.Models.Entities.Users", "User")
                         .WithMany()
                         .HasForeignKey("UserId")
@@ -418,19 +373,9 @@ namespace Booktopia.Migrations
                         .IsRequired();
                 });
 
-            modelBuilder.Entity("Booktopia.Models.Entities.Author", b =>
-                {
-                    b.Navigation("Books");
-                });
-
             modelBuilder.Entity("Booktopia.Models.Entities.Book", b =>
                 {
                     b.Navigation("BookReadingLists");
-                });
-
-            modelBuilder.Entity("Booktopia.Models.Entities.Genre", b =>
-                {
-                    b.Navigation("Books");
                 });
 
             modelBuilder.Entity("Booktopia.Models.Entities.ReadingList", b =>

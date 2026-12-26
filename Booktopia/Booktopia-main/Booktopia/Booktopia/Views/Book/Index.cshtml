@@ -14,6 +14,14 @@
     <button type="submit" class="btn btn-primary mt-2">Search</button>
 </form>
 
+<div class="my-3">
+    <span>Filter by status:</span>
+    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">All</a>
+    <a asp-action="Index" asp-route-status="@ReadingStatus.WantToRead" class="btn btn-outline-secondary btn-sm">Want to read</a>
+    <a asp-action="Index" asp-route-status="@ReadingStatus.Reading" class="btn btn-outline-secondary btn-sm">Reading</a>
+    <a asp-action="Index" asp-route-status="@ReadingStatus.Read" class="btn btn-outline-secondary btn-sm">Read</a>
+</div>
+
 <a asp-action="Add" class="btn btn-success">Add New Book</a>
 
 <table class="table">
@@ -22,6 +30,7 @@
             <th>Title</th>
             <th>Author</th>
             <th>Genre</th>
+            <th>Status</th>
             <th>Actions</th>
         </tr>
     </thead>
@@ -32,6 +41,7 @@
                 <td>@book.Title</td>
                 <td>@book.Author</td>
                 <td>@book.Genre</td>
+                <td>@book.Status.GetDisplayName()</td>
                 <td>
                     <a asp-action="Update" asp-route-id="@book.Id" class="btn btn-warning">Edit</a>
                     <form method="post" asp-controller="Book" asp-action="Delete">

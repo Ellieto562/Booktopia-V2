@@ -1,5 +1,4 @@
 ﻿using System.ComponentModel.DataAnnotations;
-using System.ComponentModel.DataAnnotations.Schema;
 
 namespace Booktopia.Models.Entities
 {
@@ -15,6 +14,8 @@ namespace Booktopia.Models.Entities
 
         [Required(ErrorMessage = "Genre is required.")]
         public string Genre { get; set; }
+
+        public ReadingStatus Status { get; set; } = ReadingStatus.WantToRead;
 
         [Required]
         public string UserId { get; set; } = string.Empty;

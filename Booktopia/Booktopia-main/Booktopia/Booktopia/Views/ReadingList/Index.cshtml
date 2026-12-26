@@ -61,7 +61,15 @@
                 <ul>
                     @foreach (var bookList in list.BookReadingLists)
                     {
-                        <li>@bookList.Book.Title by @bookList.Book.Author</li>
+                        <li>
+                            @bookList.Book.Title by @bookList.Book.Author
+                            (@bookList.Book.Status.GetDisplayName())
+                            <form method="post" asp-controller="ReadingList" asp-action="RemoveBook" class="d-inline">
+                                <input type="hidden" name="listId" value="@list.Id" />
+                                <input type="hidden" name="bookId" value="@bookList.BookId" />
+                                <button type="submit" class="btn btn-sm btn-outline-danger">Remove</button>
+                            </form>
+                        </li>
                     }
                 </ul>
             }

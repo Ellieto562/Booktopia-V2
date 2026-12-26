@@ -1,0 +1,30 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <UserSecretsId>aspnet-Booktopia-53875ee8-0bfc-409f-8a92-5af6752bee1f</UserSecretsId>
+  </PropertyGroup>
+
+  <ItemGroup>
+  <PackageReference Include="Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore" Version="8.0.*" />
+  <PackageReference Include="Microsoft.AspNetCore.Identity.EntityFrameworkCore" Version="8.0.*" />
+  <PackageReference Include="Microsoft.AspNetCore.Identity.UI" Version="8.0.*" />
+  <PackageReference Include="Microsoft.EntityFrameworkCore.Design" Version="8.0.*">
+    <PrivateAssets>all</PrivateAssets>
+    <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+  </PackageReference>
+  <PackageReference Include="Microsoft.EntityFrameworkCore.InMemory" Version="8.0.*" />
+  <PackageReference Include="Microsoft.EntityFrameworkCore.SqlServer" Version="8.0.*" />
+  <PackageReference Include="Microsoft.EntityFrameworkCore.Tools" Version="8.0.*">
+    <PrivateAssets>all</PrivateAssets>
+    <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+  </PackageReference>
+
+  <!-- Keep your existing ASP.NET Core 8 packages (e.g., Microsoft.AspNetCore.Identity.EntityFrameworkCore) -->
+  <!-- Removed: <PackageReference Include="Microsoft.AspNet.Identity.Core" ... /> -->
+</ItemGroup>
+
+
+</Project>

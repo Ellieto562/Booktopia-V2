@@ -10,6 +10,7 @@ using System.Threading.Tasks;
 namespace Booktopia.Controllers
 {
     [Authorize]
+    [AutoValidateAntiforgeryToken]
     [Route("ReadingList")]
     public class ReadingListController : Controller
     {

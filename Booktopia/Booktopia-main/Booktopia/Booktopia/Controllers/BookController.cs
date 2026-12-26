@@ -9,6 +9,7 @@ using Booktopia.Models.Entities;
 namespace Booktopia.Controllers
 {
     [Authorize]
+    [AutoValidateAntiforgeryToken]
     public class BookController : Controller
     {
         private readonly ApplicationDbContext _context;

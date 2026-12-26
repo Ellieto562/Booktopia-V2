@@ -15,14 +15,14 @@
     <StaticWebAssetEndpoint Include="_content/Booktopia/css/site.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-NP1x2CtrNiKcndRWLmIe/XXw8SbgG5UuW3xJ\u002BfjD2HE="}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"1323"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022NP1x2CtrNiKcndRWLmIe/XXw8SbgG5UuW3xJ\u002BfjD2HE=\u0022"},{"Name":"Last-Modified","Value":"Sat, 26 Dec 2026 00:08:01 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"integrity","Value":"sha256-yVHylobaKNES/dLF92u1\u002BJ3zlGoVIaNOli\u002BW7J6VWM8="}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"no-cache"},{"Name":"Content-Length","Value":"5959"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022yVHylobaKNES/dLF92u1\u002BJ3zlGoVIaNOli\u002BW7J6VWM8=\u0022"},{"Name":"Last-Modified","Value":"Sat, 26 Dec 2026 12:10:11 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
-    <StaticWebAssetEndpoint Include="_content/Booktopia/css/site.kahxtgfnro.css">
+    <StaticWebAssetEndpoint Include="_content/Booktopia/css/site.xen9zswaw8.css">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\css\site.css'))</AssetFile>
       <Selectors><![CDATA[[]]]></Selectors>
-      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"kahxtgfnro"},{"Name":"integrity","Value":"sha256-NP1x2CtrNiKcndRWLmIe/XXw8SbgG5UuW3xJ\u002BfjD2HE="},{"Name":"label","Value":"_content/Booktopia/css/site.css"}]]]></EndpointProperties>
-      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"1323"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022NP1x2CtrNiKcndRWLmIe/XXw8SbgG5UuW3xJ\u002BfjD2HE=\u0022"},{"Name":"Last-Modified","Value":"Sat, 26 Dec 2026 00:08:01 GMT"}]]]></ResponseHeaders>
+      <EndpointProperties><![CDATA[[{"Name":"fingerprint","Value":"xen9zswaw8"},{"Name":"integrity","Value":"sha256-yVHylobaKNES/dLF92u1\u002BJ3zlGoVIaNOli\u002BW7J6VWM8="},{"Name":"label","Value":"_content/Booktopia/css/site.css"}]]]></EndpointProperties>
+      <ResponseHeaders><![CDATA[[{"Name":"Accept-Ranges","Value":"bytes"},{"Name":"Cache-Control","Value":"max-age=31536000, immutable"},{"Name":"Content-Length","Value":"5959"},{"Name":"Content-Type","Value":"text/css"},{"Name":"ETag","Value":"\u0022yVHylobaKNES/dLF92u1\u002BJ3zlGoVIaNOli\u002BW7J6VWM8=\u0022"},{"Name":"Last-Modified","Value":"Sat, 26 Dec 2026 12:10:11 GMT"}]]]></ResponseHeaders>
     </StaticWebAssetEndpoint>
     <StaticWebAssetEndpoint Include="_content/Booktopia/favicon.61n19gt1b8.ico">
       <AssetFile>$([System.IO.Path]::GetFullPath('$(MSBuildThisFileDirectory)..\staticwebassets\favicon.ico'))</AssetFile>

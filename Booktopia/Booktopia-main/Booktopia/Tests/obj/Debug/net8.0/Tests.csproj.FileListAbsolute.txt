@@ -685,3 +685,18 @@ C:\Users\elica\OneDrive\Работен плот\Документи\Github\Bookto
 C:\Users\elica\OneDrive\Работен плот\Документи\Github\Booktopia-V2\Booktopia\Booktopia-main\Booktopia\Tests\obj\Debug\net8.0\Tests.csproj.Up2Date
 C:\Users\elica\OneDrive\Работен плот\Документи\Github\Booktopia-V2\Booktopia\Booktopia-main\Booktopia\Tests\obj\Debug\net8.0\Tests.genruntimeconfig.cache
 C:\Users\elica\OneDrive\Работен плот\Документи\Github\Booktopia-V2\Booktopia\Booktopia-main\Booktopia\Tests\obj\Debug\net8.0\ref\Tests.dll
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Booktopia.deps.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Booktopia.runtimeconfig.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\appsettings.Development.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\appsettings.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Booktopia.staticwebassets.runtime.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Booktopia.staticwebassets.endpoints.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\testhost.dll
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\testhost.exe
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\xunit.runner.visualstudio.dotnetcore.testadapter.dll
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\xunit.runner.reporters.netcoreapp10.dll
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\xunit.runner.utility.netcoreapp10.dll
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Tests.deps.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Tests.runtimeconfig.json
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Tests.dll
+C:\Users\elica\AppData\Local\Temp\booktopia-ui-tests-23332\Tests.pdb

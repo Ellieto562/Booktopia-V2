@@ -7163,11 +7163,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
+      "projectUniqueName": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
       "projectName": "Tests",
-      "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
+      "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
       "packagesPath": "C:\\Users\\elica\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\obj\\",
+      "outputPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -7189,8 +7189,8 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "projectReferences": {
-            "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj": {
-              "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj"
+            "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj": {
+              "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj"
             }
           }
         }

@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "C9/pZXKzdBE=",
+  "dgSpecHash": "HvD6BrskanA=",
   "success": true,
-  "projectFilePath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
+  "projectFilePath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\elica\\.nuget\\packages\\castle.core\\5.1.1\\castle.core.5.1.1.nupkg.sha512",
     "C:\\Users\\elica\\.nuget\\packages\\coverlet.collector\\6.0.0\\coverlet.collector.6.0.0.nupkg.sha512",

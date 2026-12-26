@@ -1,57 +1,93 @@
-﻿@* Views/Book/Index.cshtml *@
-
+﻿@model IEnumerable<Booktopia.Models.Entities.Book>
 
 @{
-    ViewData["Title"] = "Books List";
+    ViewData["Title"] = "My Books";
+    var books = Model.ToList();
+    var searchQuery = Context.Request.Query["searchQuery"].ToString();
+    var selectedStatus = Context.Request.Query["status"].ToString();
 }
 
-@model IEnumerable<Booktopia.Models.Entities.Book>
+<section class="page-heading">
+    <div>
+        <p class="eyebrow">Your personal library</p>
+        <h1>My Books</h1>
+        <p>Keep your reading life together, one good book at a time.</p>
+    </div>
+    <a asp-action="Add" class="btn btn-primary px-3 py-2">Add a book</a>
+</section>
 
-<h2>Book List</h2>
-
-<form method="get" asp-action="Index">
-    <input type="text" name="searchQuery" class="form-control" placeholder="Search by title, author, or genre" />
-    <button type="submit" class="btn btn-primary mt-2">Search</button>
+<form method="get" asp-action="Index" class="book-filters">
+    <div class="filter-field">
+        <label for="searchQuery">Search your library</label>
+        <input id="searchQuery" type="search" name="searchQuery" value="@searchQuery"
+               class="form-control" placeholder="Title, author, or genre" />
+    </div>
+    <div class="filter-field">
+        <label for="status">Reading status</label>
+        <select id="status" name="status" class="form-select">
+            <option value="" selected="@(string.IsNullOrEmpty(selectedStatus))">All statuses</option>
+            <option value="@ReadingStatus.WantToRead" selected="@(selectedStatus == nameof(ReadingStatus.WantToRead))">Want to read</option>
+            <option value="@ReadingStatus.Reading" selected="@(selectedStatus == nameof(ReadingStatus.Reading))">Reading</option>
+            <option value="@ReadingStatus.Read" selected="@(selectedStatus == nameof(ReadingStatus.Read))">Read</option>
+        </select>
+    </div>
+    <button type="submit" class="btn btn-primary px-3">Apply filters</button>
+    @if (!string.IsNullOrEmpty(searchQuery) || !string.IsNullOrEmpty(selectedStatus))
+    {
+        <a asp-action="Index" class="btn btn-outline-secondary px-3">Clear</a>
+    }
 </form>
 
-<div class="my-3">
-    <span>Filter by status:</span>
-    <a asp-action="Index" class="btn btn-outline-secondary btn-sm">All</a>
-    <a asp-action="Index" asp-route-status="@ReadingStatus.WantToRead" class="btn btn-outline-secondary btn-sm">Want to read</a>
-    <a asp-action="Index" asp-route-status="@ReadingStatus.Reading" class="btn btn-outline-secondary btn-sm">Reading</a>
-    <a asp-action="Index" asp-route-status="@ReadingStatus.Read" class="btn btn-outline-secondary btn-sm">Read</a>
-</div>
+<p class="book-results">@books.Count @(books.Count == 1 ? "book" : "books")</p>
 
-<a asp-action="Add" class="btn btn-success">Add New Book</a>
-
-<table class="table">
-    <thead>
-        <tr>
-            <th>Title</th>
-            <th>Author</th>
-            <th>Genre</th>
-            <th>Status</th>
-            <th>Actions</th>
-        </tr>
-    </thead>
-    <tbody>
-        @foreach (var book in Model)
+@if (books.Count > 0)
+{
+    <div class="row row-cols-1 row-cols-md-2 row-cols-xl-3 g-3">
+        @foreach (var book in books)
         {
-            <tr>
-                <td>@book.Title</td>
-                <td>@book.Author</td>
-                <td>@book.Genre</td>
-                <td>@book.Status.GetDisplayName()</td>
-                <td>
-                    <a asp-action="Update" asp-route-id="@book.Id" class="btn btn-warning">Edit</a>
-                    <form method="post" asp-controller="Book" asp-action="Delete">
-                        <input type="hidden" name="id" value="@book.Id" />
-                        <button type="submit" class="btn btn-danger" onclick="return confirm('Are you sure?');">Delete</button>
-                    </form>
+            var statusClass = book.Status switch
+            {
+                ReadingStatus.WantToRead => "status-want",
+                ReadingStatus.Reading => "status-reading",
+                ReadingStatus.Read => "status-read",
+                _ => throw new ArgumentOutOfRangeException(nameof(book.Status), book.Status, null)
+            };
 
+            <div class="col">
+                <article class="book-card">
+                    <div class="book-card-heading">
+                        <h2>@book.Title</h2>
+                        <span class="status-badge @statusClass">@book.Status.GetDisplayName()</span>
+                    </div>
+                    <p class="book-author">by @book.Author</p>
+                    <span class="genre-label">@book.Genre</span>
 
-                </td>
-            </tr>
+                    <div class="book-card-actions">
+                        <a asp-action="Update" asp-route-id="@book.Id" class="btn btn-outline-secondary btn-sm">Edit</a>
+                        <form method="post" asp-action="Delete">
+                            <input type="hidden" name="id" value="@book.Id" />
+                            <button type="submit" class="btn btn-outline-danger btn-sm"
+                                    onclick="return confirm('Remove this book from your library?');">Delete</button>
+                        </form>
+                    </div>
+                </article>
+            </div>
         }
-    </tbody>
-</table>
+    </div>
+}
+else if (!string.IsNullOrEmpty(searchQuery) || !string.IsNullOrEmpty(selectedStatus))
+{
+    <section class="empty-state">
+        <h2>No books found</h2>
+        <p>Try a different search or clear the filters to see your library.</p>
+        <a asp-action="Index" class="btn btn-outline-secondary">Clear filters</a>
+    </section>
+}
+else
+{
+    <section class="empty-state">
+        <h2>Your bookshelf is ready</h2>
+        <p>Add a book to start building your personal library.</p>
+        <a asp-action="Add" class="btn btn-primary">Add your first book</a>
+    </section>
+}

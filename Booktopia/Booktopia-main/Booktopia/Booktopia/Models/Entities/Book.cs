@@ -19,7 +19,7 @@ namespace Booktopia.Models.Entities
         [Required]
         public string UserId { get; set; } = string.Empty;
 
-        public IdentityUser User { get; set; } = null!;
+        public Users User { get; set; } = null!;
 
         public ICollection<BookReadingList> BookReadingLists { get; set; } = new List<BookReadingList>();
     }

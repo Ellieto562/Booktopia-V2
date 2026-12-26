@@ -18,9 +18,9 @@ namespace Booktopia.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
-            base.OnModelCreating(builder);
+            base.OnModelCreating(modelBuilder);
 
-            builder.Entity<Book>(entity =>
+            modelBuilder.Entity<Book>(entity =>
             {
                 entity.HasOne(b => b.User)
                 .WithMany()
@@ -28,16 +28,6 @@ namespace Booktopia.Data
                 .OnDelete(DeleteBehavior.Restrict);
 
                 entity.HasIndex(b => b.UserId);
-            });
-
-            modelBuilder.Entity<BookReadingList>(entity=> 
-            {
-                entity.HasOne(rl => rl.User)
-                .WithMany()
-                .HasForeignKey(rl => rl.UserId)
-                .OnDelete(DeleteBehavevior.Restrict);
-
-                entity.HasIndex(rl=>rl.UserId);
             });
 
             modelBuilder.Entity<BookReadingList>(entity =>

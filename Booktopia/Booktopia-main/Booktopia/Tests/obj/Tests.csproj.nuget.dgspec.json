@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Tests\\Tests.csproj": {}
+    "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj": {}
   },
   "projects": {
-    "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Booktopia\\Booktopia.csproj": {
+    "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Booktopia\\Booktopia.csproj",
+        "projectUniqueName": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj",
         "projectName": "Booktopia",
-        "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Booktopia\\Booktopia.csproj",
+        "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj",
         "packagesPath": "C:\\Users\\elica\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Booktopia\\obj\\",
+        "outputPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -51,37 +51,37 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
-            "Microsoft.AspNet.Identity.Core": {
-              "target": "Package",
-              "version": "[2.2.4, )"
-            },
             "Microsoft.AspNetCore.Diagnostics.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[8.0.8, )"
+              "version": "[8.0.*, )"
             },
             "Microsoft.AspNetCore.Identity.EntityFrameworkCore": {
               "target": "Package",
-              "version": "[8.0.8, )"
+              "version": "[8.0.*, )"
             },
             "Microsoft.AspNetCore.Identity.UI": {
               "target": "Package",
-              "version": "[8.0.8, )"
+              "version": "[8.0.*, )"
             },
             "Microsoft.EntityFrameworkCore.Design": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.2, )"
+              "version": "[8.0.*, )"
             },
-            "Microsoft.EntityFrameworkCore.SqlServer": {
+            "Microsoft.EntityFrameworkCore.InMemory": {
               "target": "Package",
-              "version": "[9.0.2, )"
+              "version": "[8.0.*, )"
+            },
+            "Microsoft.EntityFrameworkCore.Sqlite": {
+              "target": "Package",
+              "version": "[8.0.*, )"
             },
             "Microsoft.EntityFrameworkCore.Tools": {
               "include": "Runtime, Build, Native, ContentFiles, Analyzers, BuildTransitive",
               "suppressParent": "All",
               "target": "Package",
-              "version": "[9.0.2, )"
+              "version": "[8.0.*, )"
             }
           },
           "imports": [
@@ -125,14 +125,14 @@
         }
       }
     },
-    "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Tests\\Tests.csproj": {
+    "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Tests\\Tests.csproj",
+        "projectUniqueName": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
         "projectName": "Tests",
-        "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Tests\\Tests.csproj",
+        "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\Tests.csproj",
         "packagesPath": "C:\\Users\\elica\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Tests\\obj\\",
+        "outputPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Tests\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -154,8 +154,8 @@
           "net8.0": {
             "targetAlias": "net8.0",
             "projectReferences": {
-              "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Booktopia\\Booktopia.csproj": {
-                "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\GitHub\\Booktopia\\Booktopia\\Booktopia\\Booktopia.csproj"
+              "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj": {
+                "projectPath": "C:\\Users\\elica\\OneDrive\\Работен плот\\Документи\\Github\\Booktopia-V2\\Booktopia\\Booktopia-main\\Booktopia\\Booktopia\\Booktopia.csproj"
               }
             }
           }

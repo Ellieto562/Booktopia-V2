@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Booktopia")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+3f1ce012d7c0a33829782eaa6d0a8a07a3143e6a")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d06477b5c216b0fa4882d93b297eb5a0de954960")]
 [assembly: System.Reflection.AssemblyProductAttribute("Booktopia")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Booktopia")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
